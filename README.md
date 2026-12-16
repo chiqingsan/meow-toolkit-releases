@@ -125,6 +125,7 @@
 欢迎加入 **假如我有一只鸭吉吉**，交流 MioToKit 的使用体验、反馈问题或分享建议。
 
 - QQ 群号：**329918437**
+- [一键申请加入「假如我有一只鸭吉吉」](https://qm.qq.com/cgi-bin/qm/qr?k=SDu3C4U6GlJ4P_gQkTsvhuFN3m41qrTP&jump_from=webapi&authKey=rZGkrIzvVL5Urv7sNhMhDI8t+dl+VnpVQqkESwffhZHx1pSv8upDg+uy95+7W8oT)
 - 在 QQ 中搜索群号，或用 QQ 扫描下方二维码申请加入。
 
 <img src="screenshots/qq-group.png" alt="假如我有一只鸭吉吉 QQ 群二维码，群号 329918437" width="280">
